@@ -1,5 +1,8 @@
 # Macro AI Documentation
 
+> **These docs date from 2025, and the project is no longer developed.** The roadmap, targets and multi-model plans below
+> were never carried out. The [main README](../README.md) says what was built.
+
 Welcome to the comprehensive documentation for the Macro AI monorepo. This documentation provides everything you need to
 understand, develop, deploy, and maintain the Macro AI application, including our strategic evolution toward multi-model
 AI capabilities and research-grade source attribution.
